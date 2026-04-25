@@ -1,8 +1,6 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Footer from '../components/Footer';
 import BackButton from '../components/BackButton';
-
-import { useEffect } from 'react';
 
 const Contact = () => {
   useEffect(() => {
