@@ -14,9 +14,9 @@ export const products = [
       'Work: Black embroidery + Sitara on sleeves & front'
     ],
     images: [
-      '/Black Abaya with Black Work(1).png',
-      '/Black Abaya with Black Work(2).png',
-      '/Black Abaya with Black Work(3).png',
+      '/Black Abaya with Black Work(1).webp',
+      '/Black Abaya with Black Work(2).webp',
+      '/Black Abaya with Black Work(3).webp',
     ],
     sizes: ['58'],
     rating: 4.8,
@@ -39,9 +39,9 @@ export const products = [
       'Extras: Matching tassel detail at the neck'
     ],
     images: [
-      '/Black Abaya with Maroon Work(1).png',
-      '/Black Abaya with Maroon Work(2).png',
-      '/Black Abaya with Maroon Work(3).png',
+      '/Black Abaya with Maroon Work(1).webp',
+      '/Black Abaya with Maroon Work(2).webp',
+      '/Black Abaya with Maroon Work(3).webp',
     ],
     sizes: ['58'],
     rating: 4.9,
@@ -63,9 +63,9 @@ export const products = [
       'Work: Defined maroon & black border embroidery + Sitara work'
     ],
     images: [
-      '/Second Black Abaya with Maroon Work(1).png',
-      '/Second Black Abaya with Maroon Work(2).png',
-      '/Second Black Abaya with Maroon Work(3).png',
+      '/Second Black Abaya with Maroon Work(1).webp',
+      '/Second Black Abaya with Maroon Work(2).webp',
+      '/Second Black Abaya with Maroon Work(3).webp',
     ],
     sizes: ['58'],
     rating: 4.7,
@@ -87,9 +87,9 @@ export const products = [
       'Vibe: Artistic, bold, and very comfortable'
     ],
     images: [
-      '/Turkish Kaaftan Abaya(1).png',
-      '/Turkish Kaaftan Abaya(2).png',
-      '/Turkish Kaaftan Abaya(3).png',
+      '/Turkish Kaaftan Abaya(1).webp',
+      '/Turkish Kaaftan Abaya(2).webp',
+      '/Turkish Kaaftan Abaya(3).webp',
     ],
     sizes: ['58'],
     rating: 4.9,
@@ -112,9 +112,9 @@ export const products = [
       'Vibe: Fresh, breezy, and very clean girl aesthetic'
     ],
     images: [
-      '/Tie n Dye Abaya(1).png',
-      '/Tie n Dye Abaya(2).png',
-      '/Tie n Dye Abaya(3).png',
+      '/Tie n Dye Abaya(1).webp',
+      '/Tie n Dye Abaya(2).webp',
+      '/Tie n Dye Abaya(3).webp',
     ],
     sizes: ['58'],
     rating: 4.8,
@@ -137,9 +137,9 @@ export const products = [
       'Vibe: Soft, feminine, and totally heat-proof'
     ],
     images: [
-      '/Emglish Printed Abaya(1).png',
-      '/Emglish Printed Abaya(2).png',
-      '/Emglish Printed Abaya(3).png',
+      '/Emglish Printed Abaya(1).webp',
+      '/Emglish Printed Abaya(2).webp',
+      '/Emglish Printed Abaya(3).webp',
     ],
     sizes: ['58'],
     rating: 4.6,
@@ -155,7 +155,7 @@ export const products = [
     category: 'Set',
     description: 'If you\'re looking for a complete modest look in one go, this is it. This is a 4-piece butterfly abaya set made from our signature soft Nida stuff. The fabric is smooth and breathable. The butterfly cut gives you that extra wide, flowing coverage, and because it\'s a full set, everything matches perfectly.',
     details: [
-      '4-Piece Set Includes: Outer Butterfly Abaya, Matching Inner, Coordinating Hijab, Matching Niqab',
+      '4-Piece Set Includes: Outer Butterfly Abaya, Matching Inner, Coordinating Shawl, Matching Niqab',
       'Fabric: Premium Soft Nida (doesn\'t cling)',
       'Style: Wide Butterfly Cut',
       'Color: Soft Blush Pink',
@@ -163,9 +163,9 @@ export const products = [
       'Vibe: Full coverage, soft aesthetic, and very graceful'
     ],
     images: [
-      '/Pink Butterfly Abaya(1).png',
-      '/Pink Butterfly Abaya(2).png',
-      '/Pink Butterfly Abaya(3).png',
+      '/Pink Butterfly Abaya(1).webp',
+      '/Pink Butterfly Abaya(2).webp',
+      '/Pink Butterfly Abaya(3).webp',
     ],
     sizes: ['58'],
     rating: 4.9,
@@ -188,9 +188,9 @@ export const products = [
       'Length: 58"'
     ],
     images: [
-      '/Blue Embroidered(1).png',
-      '/Blue Embroidered(2).png',
-      '/Blue Embroidered(3).png',
+      '/Blue Embroidered(1).webp',
+      '/Blue Embroidered(2).webp',
+      '/Blue Embroidered(3).webp',
     ],
     sizes: ['58'],
     rating: 4.8,
@@ -213,9 +213,9 @@ export const products = [
       'Style: Front button-up with elastic cuffs'
     ],
     images: [
-      '/Black n White Abaya(1).png',
-      '/Black n White Abaya(2).png',
-      '/Black n White Abaya(3).png',
+      '/Black n White Abaya(1).webp',
+      '/Black n White Abaya(2).webp',
+      '/Black n White Abaya(3).webp',
     ],
     sizes: ['58'],
     rating: 4.7,
@@ -238,9 +238,9 @@ export const products = [
       'Style: Front button-up with elastic cuffs'
     ],
     images: [
-      '/Cheetah Printed Abaya(1).png',
-      '/Cheetah Printed Abaya(2).png',
-      '/Cheetah Printed Abaya(3).png',
+      '/Cheetah Printed Abaya(1).webp',
+      '/Cheetah Printed Abaya(2).webp',
+      '/Cheetah Printed Abaya(3).webp',
     ],
     sizes: ['58'],
     rating: 4.9,

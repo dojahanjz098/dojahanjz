@@ -59,7 +59,7 @@ const FloatingSocial = () => {
         >
           {socialLinks.map((item, index) => (
             <a
-              key={item.label}
+              key={index}
               href={item.link}
               target="_blank"
               rel="noopener noreferrer"

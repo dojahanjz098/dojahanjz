@@ -1,9 +1,11 @@
+import { Link } from 'react-router-dom';
+
 const CategorySection = () => {
   const categories = [
-    { name: 'Classic Abayas', subtitle: 'Elegant everyday silhouettes', image: '/Black Abaya with Black Work(1).png' },
-    { name: 'Luxury Abayas', subtitle: 'Premium stitched designs', image: '/Black Abaya with Maroon Work(1).png' },
-    { name: 'Shawl Collection', subtitle: 'Soft graceful layers', image: '/Pink Butterfly Abaya(2).png' },
-    { name: 'New Arrivals', subtitle: 'Fresh premium styles', image: '/Blue Embroidered(1).png' },
+    { name: 'Classic Abayas', subtitle: 'Elegant everyday silhouettes', image: '/Black Abaya with Black Work(1).webp', path: '/shop?category=Abaya' },
+    { name: 'Luxury Abayas', subtitle: 'Premium stitched designs', image: '/Black Abaya with Maroon Work(1).webp', path: '/shop?category=Abaya' },
+    { name: 'Shawl Collection', subtitle: 'Soft graceful layers', image: '/Pink Butterfly Abaya(2).webp', path: '/shop?category=Shawl' },
+    { name: 'New Arrivals', subtitle: 'Fresh premium styles', image: '/Blue Embroidered(1).webp', path: '/shop?new=true' },
   ];
 
   return (
@@ -15,9 +17,9 @@ const CategorySection = () => {
         </div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           {categories.map((category) => (
-            <a
+            <Link
               key={category.name}
-              href="#"
+              to={category.path}
               className="group relative overflow-hidden rounded-2xl h-44 sm:h-52 md:h-64 shadow-lg transition duration-300 hover:scale-[1.02]"
             >
               <img
@@ -30,7 +32,7 @@ const CategorySection = () => {
                 <h3 className="font-semibold text-lg">{category.name}</h3>
                 <p className="text-sm text-gray-200">{category.subtitle}</p>
               </div>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

@@ -12,8 +12,7 @@ const Checkout = () => {
   useEffect(() => {
     document.title = 'Checkout | Dojahan';
   }, []);
-
-  const shipping = cartItems.length > 0 ? 500 : 0;
+  const shipping = cartItems.length > 0 ? 149.9 : 0;
   const totalAmount = subtotal + shipping;
 
   const [sameAsShipping, setSameAsShipping] = useState(true);

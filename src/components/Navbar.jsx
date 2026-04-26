@@ -30,13 +30,15 @@ const Navbar = () => {
         </button>
 
         <div className="flex-1 text-center md:text-left md:flex-none">
-          <Link to="/" className="flex items-center gap-3 text-xl md:text-2xl font-heading font-semibold tracking-tight text-black">
-            <img 
-              src="/dojahan.png" 
-              alt="Dojahan Logo" 
-              className="w-10 h-10 object-cover rounded-full"
+          <Link
+            to="/"
+            className="flex items-center justify-center md:justify-start"
+          >
+            <img
+              src="/dojahan.png"
+              alt="Dojahan Logo"
+              className="h-10 md:h-12 w-auto object-contain"
             />
-            <span>Dojahan</span>
           </Link>
         </div>
 
@@ -73,7 +75,7 @@ const Navbar = () => {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.1 5H19M7 13v8a2 2 0 002 2h10a2 2 0 002-2v-3" />
             </svg>
             {cartCount > 0 && (
-              <span className="absolute -top-2 -right-2 flex h-4 w-4 items-center justify-center rounded-full bg-black text-[10px] font-bold text-white">
+              <span className="absolute -top-1 -right-1 flex min-w-[18px] h-[18px] items-center justify-center rounded-full bg-black text-[10px] font-semibold text-white">
                 {cartCount}
               </span>
             )}
@@ -91,10 +93,15 @@ const Navbar = () => {
               </span>
             )}
           </Link>
-          <Link to="/cart" className="text-slate-900" aria-label="Cart mobile">
+          <Link to="/cart" className="relative text-slate-900" aria-label="Cart mobile">
             <svg className="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.1 5H19M7 13v8a2 2 0 002 2h10a2 2 0 002-2v-3" />
             </svg>
+            {cartCount > 0 && (
+              <span className="absolute -top-1 -right-1 flex min-w-[18px] h-[18px] items-center justify-center rounded-full bg-black text-[10px] font-semibold text-white">
+                {cartCount}
+              </span>
+            )}
           </Link>
         </div>
       </div>

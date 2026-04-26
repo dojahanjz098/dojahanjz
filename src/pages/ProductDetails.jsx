@@ -158,8 +158,8 @@ const ProductDetails = () => {
           <div className="flex flex-col space-y-6">
             {/* Title & Rating */}
             <div className="space-y-1">
-              <h1 className="text-2xl md:text-4xl font-heading font-semibold text-black">{product.name}</h1>
-              <p className="text-sm md:text-base text-gray-600 font-medium">{product.title}</p>
+              <h1 className="text-2xl md:text-4xl font-heading font-semibold text-black">{product.title}</h1>
+              <p className="text-sm md:text-base text-gray-600 font-medium">{product.name}</p>
               <p className="text-[10px] md:text-xs uppercase tracking-[0.2em] text-gray-400">{product.category}</p>
 
               {/* Rating */}

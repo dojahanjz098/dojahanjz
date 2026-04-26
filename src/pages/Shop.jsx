@@ -1,5 +1,5 @@
 import { useMemo, useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import ProductCard from '../components/ProductCard';
 import Footer from '../components/Footer';
 import LoadingSpinner from '../components/LoadingSpinner';
@@ -7,13 +7,17 @@ import { products } from '../data/products';
 import BackButton from '../components/BackButton';
 import { formatPrice } from '../utils/formatPrice';
 
-const categories = ['All', 'Abaya', 'Kaftan', 'Set'];
+const categories = ['All', 'Abaya', 'Kaftan', 'Shawl', 'Set'];
 const colors = ['All', 'Black', 'Beige', 'Brown', 'Pink', 'Gray'];
 const sizes = ['All', 'S', 'M', 'L', 'XL'];
 
 const Shop = () => {
+  const [searchParams] = useSearchParams();
+  const categoryParam = searchParams.get('category');
+  const newParam = searchParams.get('new');
+
   const [search, setSearch] = useState('');
-  const [category, setCategory] = useState('All');
+  const [category, setCategory] = useState(categoryParam || 'All');
   const [price, setPrice] = useState(20000);
   const [colorFilter, setColorFilter] = useState('All');
   const [sizeFilter, setSizeFilter] = useState('All');
@@ -25,6 +29,12 @@ const Shop = () => {
     const t = setTimeout(() => setLoading(false), 600);
     return () => clearTimeout(t);
   }, []);
+
+  useEffect(() => {
+    if (categoryParam) {
+      setCategory(categoryParam);
+    }
+  }, [categoryParam]);
 
   // Randomize product display
   const randomizedProducts = useMemo(() => {
@@ -46,9 +56,11 @@ const Shop = () => {
       const matchesPrice = product.price <= price;
       const matchesColor = colorFilter === 'All' || (product.colors || []).includes(colorFilter);
       const matchesSize = sizeFilter === 'All' || (product.sizes || []).includes(sizeFilter);
-      return matchesSearch && matchesCategory && matchesPrice && matchesColor && matchesSize;
+      const matchesNew = newParam !== 'true' || product.isNew;
+      
+      return matchesSearch && matchesCategory && matchesPrice && matchesColor && matchesSize && matchesNew;
     });
-  }, [search, category, price, colorFilter, sizeFilter, categorizedProducts]);
+  }, [search, category, price, colorFilter, sizeFilter, categorizedProducts, newParam]);
 
   const clearFilters = () => {
     setSearch('');

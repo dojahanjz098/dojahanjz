@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { FaInstagram, FaTiktok } from 'react-icons/fa';
 
 const Footer = () => {
   return (
@@ -8,7 +9,7 @@ const Footer = () => {
           <div className="space-y-3 md:space-y-4 text-center md:text-left">
             <h3 className="text-xl md:text-2xl font-heading font-semibold">Dojahan</h3>
             <p className="text-xs md:text-sm leading-6 md:leading-7 text-gray-400">
-              Luxury abayas and hijabs designed for elegant modest style. Discover premium materials, refined silhouettes, and thoughtful details.
+              Luxury abayas and shawls designed for elegant modest style. Discover premium materials, refined silhouettes, and thoughtful details.
             </p>
           </div>
           <div className="space-y-4 text-center md:text-left">
@@ -33,9 +34,13 @@ const Footer = () => {
             <p className="text-[10px] md:text-sm uppercase tracking-[0.4em] text-gray-500">Contact</p>
             <p className="text-xs md:text-sm text-gray-400">dojahanjz@gmail.com</p>
             <p className="text-xs md:text-sm text-gray-400">+92 333 996 8278</p>
-            <div className="flex items-center justify-center md:justify-start gap-4 pt-2 text-gray-400">
-              <a href="#" className="transition hover:text-white">Instagram</a>
-              <a href="#" className="transition hover:text-white">Pinterest</a>
+            <div className="flex items-center justify-center md:justify-start gap-5 pt-3 text-gray-400">
+              <a href="https://www.instagram.com/dojahan.official/" target="_blank" rel="noopener noreferrer" className="transition hover:text-white" aria-label="Instagram">
+                <FaInstagram size={20} />
+              </a>
+              <a href="https://www.tiktok.com/@dojahan.official_?_r=1&_t=ZS-95lexuDJtXs" target="_blank" rel="noopener noreferrer" className="transition hover:text-white" aria-label="TikTok">
+                <FaTiktok size={18} />
+              </a>
             </div>
           </div>
         </div>

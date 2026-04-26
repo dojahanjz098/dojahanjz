@@ -25,12 +25,12 @@ const Hero = () => {
       {/* Dark readability overlay */}
       <div className="absolute inset-0 bg-black/55 z-10" />
 
-      <div className={`relative z-20 mx-auto max-w-7xl px-6 lg:px-8 w-full transition-all duration-[2000ms] ease-out ${mounted ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-8 scale-105'}`}>
+      <div className={`relative z-20 mx-auto max-w-7xl px-6 lg:px-8 w-full transition-all duration-[2000ms] ease-out font-montserrat ${mounted ? 'opacity-100 translate-y-0 scale-100' : 'opacity-0 translate-y-8 scale-105'}`}>
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-12">
           {/* Left Side Content */}
           <div className="max-w-2xl space-y-6 md:space-y-8 text-center lg:text-left">
             <p className="text-[10px] md:text-sm uppercase tracking-[0.5em] text-white/90 font-medium">Luxury Modest Fashion</p>
-            <h1 className="text-4xl md:text-6xl font-heading font-semibold tracking-tight text-white leading-[1.1]">
+            <h1 className="text-4xl md:text-6xl font-semibold tracking-tight text-white leading-[1.1]">
               Elegant Modest Fashion <br className="hidden md:block" /> for Every Woman
             </h1>
             <p className="text-sm md:text-lg leading-relaxed text-gray-200 max-w-xl mx-auto lg:mx-0">
@@ -49,11 +49,11 @@ const Hero = () => {
           </div>
 
           {/* Right Side - Premium Image Cards */}
-          <div className="grid gap-4 md:gap-6 grid-cols-2 lg:w-[500px]">
+          <div className="hidden md:grid gap-4 md:gap-6 grid-cols-2 lg:w-[500px]">
             {/* Luxury Abaya Card */}
             <div className="group relative overflow-hidden rounded-3xl shadow-xl">
               <img
-                src="/Black Abaya with Black Work(1).png"
+                src="/Black Abaya with Black Work(1).webp"
                 alt="Luxury Abaya"
                 className="w-full h-96 object-cover transition duration-500 hover:scale-105"
               />
@@ -64,7 +64,7 @@ const Hero = () => {
               {/* Premium Style Card */}
               <div className="group relative overflow-hidden rounded-3xl shadow-xl">
                 <img
-                  src="/Blue Embroidered(1).png"
+                  src="/Blue Embroidered(1).webp"
                   alt="Premium Style"
                   className="w-full h-44 object-cover transition duration-500 hover:scale-105"
                 />
@@ -74,7 +74,7 @@ const Hero = () => {
               {/* Elegant Kaftan Card */}
               <div className="group relative overflow-hidden rounded-3xl shadow-xl">
                 <img
-                  src="/Turkish Kaaftan Abaya(1).png"
+                  src="/Turkish Kaaftan Abaya(1).webp"
                   alt="Elegant Kaftan"
                   className="w-full h-44 object-cover transition duration-500 hover:scale-105"
                 />
